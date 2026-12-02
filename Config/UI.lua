@@ -156,6 +156,8 @@ function UI:showCustomDialog(title, text, buttons)
         local btn = frame.buttons[i]
         if not btn then
             btn = addon.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn1",
                 parent = frame,
                 text = "",
                 onClick = function() end,
@@ -217,6 +219,8 @@ function UI:showInputDialog(title, text, defaultValue, onConfirm, onCancel)
         frame.editBox = editBox
         
         frame.confirmBtn = addon.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn2",
             parent = frame,
             text = "Confirm",
             onClick = function() end,
@@ -227,6 +231,8 @@ function UI:showInputDialog(title, text, defaultValue, onConfirm, onCancel)
         frame.confirmBtn:SetPoint("BOTTOMLEFT", frame, "BOTTOMLEFT", 45, 15)
         
         local cancelBtn = addon.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn3",
             parent = frame,
             text = "Cancel",
             onClick = function() end,
@@ -554,6 +560,8 @@ function UI:updateProfileList()
             row.nameText = nameText
             
             local loadBtn = addon.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn4",
                 parent = row,
                 text = "Load",
                 onClick = function() end,
@@ -572,6 +580,8 @@ function UI:updateProfileList()
             row.menuBtn = menuBtn
             
             local deleteBtn = addon.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn5",
                 parent = row,
                 text = "X",
                 onClick = function() end,
@@ -782,6 +792,7 @@ function UI:buildGeneralTab(panel)
     local content = panel.content
     
     local autoSyncCb = uiContext:createCheckbox({
+        name = "AscensionKeybindSyncAutoSyncCb",
         parent = content,
         text = "Enable Auto-Sync",
         tooltip = "Automatically saves and loads profiles on changes and spec swaps.",
@@ -825,6 +836,8 @@ function UI:buildGeneralTab(panel)
     self.configFrame:SetScript("OnEvent", updateLabel)
     
     local saveBtn = uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn6",
         parent = content,
         text = "Save Profile",
         onClick = function()
@@ -838,6 +851,8 @@ function UI:buildGeneralTab(panel)
     self.configFrame.saveBtn = saveBtn
     
     local loadBtn = uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn7",
         parent = content,
         text = "Load Profile",
         onClick = function()
@@ -869,6 +884,8 @@ function UI:buildProfilesTab(panel)
     local content = panel.content
     
     local createBtn = uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn8",
         parent = content,
         text = "Create Profile",
         onClick = function()
@@ -880,6 +897,7 @@ function UI:buildProfilesTab(panel)
     createBtn:SetPoint("TOPLEFT", content, "TOPLEFT", 15, -15)
     
     local importBtn = uiContext:createButton({
+            tooltip = nil,
         parent = content,
         text = "Import Profile",
         onClick = function()
@@ -929,6 +947,8 @@ function UI:buildIgnoredTab(panel)
     subtitle:SetText("These spells won't be saved or cleared by Auto-Sync.")
     
     local addBtn = uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn9",
         parent = content,
         text = "Add Ability (ID or Name)",
         onClick = function()
@@ -1013,6 +1033,8 @@ function UI:showMacroConflictDialog(newMacros, conflicts, onApply, onCancel)
         frame.scrollChild = scrollChild
         
         local applyBtn = addon.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn10",
             parent = frame,
             text = "Apply Selected",
             onClick = function() end,
@@ -1024,6 +1046,8 @@ function UI:showMacroConflictDialog(newMacros, conflicts, onApply, onCancel)
         frame.applyBtn = applyBtn
         
         local skipBtn = addon.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn11",
             parent = frame,
             text = "Skip All",
             onClick = function() end,
@@ -1035,6 +1059,8 @@ function UI:showMacroConflictDialog(newMacros, conflicts, onApply, onCancel)
         frame.skipBtn = skipBtn
         
         local cancelBtn = addon.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn12",
             parent = frame,
             text = "Cancel",
             onClick = function()
@@ -1282,6 +1308,8 @@ function UI:showExportImportDialog(mode, bindingsOrCallback)
         frame.statusText = statusText
         
         local actionBtn = addon.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn13",
             parent = frame,
             text = "",
             onClick = function() end,
@@ -1293,6 +1321,8 @@ function UI:showExportImportDialog(mode, bindingsOrCallback)
         frame.actionBtn = actionBtn
         
         local cancelBtn = addon.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn14",
             parent = frame,
             text = "Close",
             onClick = function() frame:Hide() end,
@@ -1480,6 +1510,8 @@ function UI:updateIgnoreList()
             row.nameText = nameText
             
             local deleteBtn = addon.uiContext:createButton({
+            tooltip = nil,
+            name = "AscensionKeybindSyncBtn15",
                 parent = row,
                 text = "X",
                 onClick = function() end,

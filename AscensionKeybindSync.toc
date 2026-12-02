@@ -1,11 +1,11 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Ascension Keybind Sync
 ## Notes: Sync action bars based on Class and Specialization.
 ## Author: Aka-DoctorCode
 ## Version: @project-version@
 ## SavedVariables: AscensionKeybindSyncDB
-## RequiredDeps: AscensionSuit
-## IconTexture: Interface\AddOns\AscensionKeybindSync\Media\AkaDoctorCode.png
+## RequiredDeps: AscensionFactory
+## IconTexture: Interface\AddOns\AscensionKeybindSync\Media\AkaDoctorCode.jpeg
 ## X-Curse-Project-ID: 1554964
 ## X-Wago-ID: L6J9pRNv
 
